@@ -12,7 +12,7 @@ Web developer and computing student. I build backend APIs, full stack web apps a
 **Frontend:** HTML · CSS · JavaScript · Responsive design · Canvas API · GSAP
 **Tools:** Git · GitHub
 
-## 🚀 Projects
+##  Projects
 
 ### [Link Shortener API](https://github.com/shumailhaider/link-shortener-api): work in progress
 URL shortener backend with click tracking, database migrations, a health check and automated tests. Next: Docker, deployment on AWS, and a CI/CD pipeline.
