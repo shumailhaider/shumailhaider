@@ -30,6 +30,6 @@ A focus app that *redirects* you instead of blocking you. When you reach for Ins
 Portfolio site whose intro is thousands of animated dots that gather to write the artist's name.
 `JavaScript` `Canvas` `GSAP`
 
-## 📫 Contact
+##  Contact
 
 Email: shumailhdr@gmail.com  LinkedIn: https://www.linkedin.com/in/shumail-haider-870306265/
