@@ -1,18 +1,18 @@
-# Hi, I'm Shumail 👋
+# Hi, I'm Shumail 
 
 Web developer and computing student. I build websites and full stack web apps, from the database and API to the design and animations, and I've built sites for real clients and businesses.
 
-🌱 **Currently learning:** React and Node.js / Express
-💡 **Interested in:** building products that solve real problems
+ **Currently learning:** React and Node.js / Express
+ **Interested in:** building products that solve real problems
 
-## 🛠 Skills
+##  Skills
 
 **Frontend:** HTML · CSS · JavaScript · Responsive design · Canvas API · GSAP
 **Backend:** PHP · REST APIs · Authentication & security
 **Databases:** MySQL
 **Tools:** Git · GitHub · Formspree · Calendly
 
-## 🚀 Projects
+##  Projects
 
 ### Calm Space: mental wellbeing web app
 Full stack app with user accounts, an admin dashboard, a JSON REST API and a MySQL database. Users plan wellbeing activities and follow a guided breathing timer.
@@ -32,4 +32,4 @@ Portfolio site whose intro is thousands of animated dots that gather to write th
 
 ## 📫 Contact
 
-Email: shumailhdr@gmail.com 
+Email: shumailhdr@gmail.com  LinkedIn: https://www.linkedin.com/in/shumail-haider-870306265/
