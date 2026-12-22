@@ -1,10 +1,7 @@
 # Hi, I'm Shumail 
 
 Web developer and computing student. I build backend APIs, full stack web apps and websites, and I've built sites for real clients and businesses.
-
- **Currently learning:** Docker, AWS, CI/CD with GitHub Actions, React
- **Interested in:** backend engineering and building products that solve real problems
-
+ 
 ##  Skills
 
 **Backend:** Python · FastAPI · PHP · REST APIs · SQLAlchemy · Alembic · pytest
